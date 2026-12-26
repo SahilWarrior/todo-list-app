@@ -1,0 +1,156 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Design */
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Main Container */
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+h1 {
+    color: #20304a;
+    margin-bottom: 8px;
+    font-size: 28px;
+}
+
+/* Subtitle */
+.subtitle {
+    color: #788397;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* Task Form */
+form {
+    display: flex;
+    gap: 10px;
+}
+
+/* Input Field */
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #3169d5;
+}
+
+/* Buttons */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 15px;
+
+    background: #3169d5;
+    color: white;
+
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Filter Buttons */
+.filters {
+    display: flex;
+    gap: 8px;
+    margin: 25px 0 15px;
+}
+
+.filter {
+    background: #e9eef7;
+    color: #34445e;
+}
+
+.filter.active {
+    background: #3169d5;
+    color: white;
+}
+
+/* Task List */
+#taskList {
+    list-style: none;
+}
+
+/* Individual Task */
+.task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 14px 5px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+/* Task Text */
+.task span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Completed Task */
+.task.completed span {
+    text-decoration: line-through;
+    color: #9aa3af;
+}
+
+/* Delete Button */
+.delete {
+    background: #e74c3c;
+    padding: 8px 12px;
+}
+
+/* Task Counter */
+#taskCount {
+    color: #788397;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 400px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+}
